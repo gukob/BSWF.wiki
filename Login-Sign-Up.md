@@ -1,0 +1,1 @@
+We will use login/password and Google login.
